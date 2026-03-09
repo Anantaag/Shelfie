@@ -1,0 +1,87 @@
+2025-11-18 23:51:50,605 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-18 23:54:48,206 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-18 23:55:18,115 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-18 23:56:04,023 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-19 00:00:22,622 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-19 00:01:48,076 - INFO - Successfully imported all backend modules
+2025-11-19 00:01:53,339 - INFO - Successfully imported all backend modules
+2025-11-20 10:34:10,050 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:34:22,448 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:36:22,137 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:36:47,828 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:42:42,190 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:43:09,537 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:43:22,329 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:44:33,457 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:46:43,331 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 10:47:46,582 - INFO - === MEAL SUGGESTION API CALL START (TEXT) ===
+2025-11-20 10:47:46,582 - INFO - Timestamp: 2025-11-20 10:47:46
+2025-11-20 10:48:24,650 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-11-20 10:55:23,596 - INFO - === MEAL SUGGESTION API CALL START (TEXT) ===
+2025-11-20 10:55:23,597 - INFO - Timestamp: 2025-11-20 10:55:23
+2025-11-20 10:56:00,812 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-11-20 11:21:09,529 - INFO - === API CALL START ===
+2025-11-20 11:21:09,529 - INFO - Timestamp: 2025-11-20 11:21:09
+2025-11-20 11:21:09,530 - INFO - Input text length: 1630 characters
+2025-11-20 11:21:09,530 - INFO - Estimated input tokens: 407
+2025-11-20 11:21:09,530 - INFO - Vision AI enabled: False
+2025-11-20 11:21:09,530 - INFO - Target language: en
+2025-11-20 11:21:28,690 - INFO - ACTUAL TOKEN USAGE:
+2025-11-20 11:21:28,691 - INFO - Input tokens: 644
+2025-11-20 11:21:28,691 - INFO - Output tokens: 423
+2025-11-20 11:21:28,691 - INFO - Total tokens: 4028
+2025-11-20 11:21:28,691 - INFO - === API CALL END ===
+2025-11-20 11:22:06,389 - INFO - === API CALL START ===
+2025-11-20 11:22:06,390 - INFO - Timestamp: 2025-11-20 11:22:06
+2025-11-20 11:22:06,390 - INFO - Input text length: 1630 characters
+2025-11-20 11:22:06,390 - INFO - Estimated input tokens: 407
+2025-11-20 11:22:06,390 - INFO - Vision AI enabled: False
+2025-11-20 11:22:06,390 - INFO - Target language: en
+2025-11-20 11:22:20,148 - INFO - ACTUAL TOKEN USAGE:
+2025-11-20 11:22:20,149 - INFO - Input tokens: 644
+2025-11-20 11:22:20,149 - INFO - Output tokens: 374
+2025-11-20 11:22:20,149 - INFO - Total tokens: 3241
+2025-11-20 11:22:20,149 - INFO - === API CALL END ===
+2025-11-20 11:57:54,122 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-11-20 12:02:26,513 - INFO - === MEAL SUGGESTION API CALL START (TEXT) ===
+2025-11-20 12:02:26,515 - INFO - Timestamp: 2025-11-20 12:02:26
+2025-11-20 12:03:12,127 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-11-20 12:29:00,614 - INFO - === MEAL SUGGESTION API CALL START (TEXT) ===
+2025-11-20 12:29:00,615 - INFO - Timestamp: 2025-11-20 12:29:00
+2025-11-20 12:29:33,632 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-12-29 19:35:12,233 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-12-29 19:39:07,909 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-12-30 17:16:32,543 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2025-12-30 17:21:36,782 - INFO - === API CALL START ===
+2025-12-30 17:21:36,784 - INFO - Timestamp: 2025-12-30 17:21:36
+2025-12-30 17:21:36,784 - INFO - Input text length: 1630 characters
+2025-12-30 17:21:36,784 - INFO - Estimated input tokens: 407
+2025-12-30 17:21:36,784 - INFO - Vision AI enabled: False
+2025-12-30 17:21:36,784 - INFO - Target language: en
+2025-12-30 17:21:59,473 - INFO - ACTUAL TOKEN USAGE:
+2025-12-30 17:21:59,474 - INFO - Input tokens: 644
+2025-12-30 17:21:59,474 - INFO - Output tokens: 479
+2025-12-30 17:21:59,474 - INFO - Total tokens: 4261
+2025-12-30 17:21:59,474 - INFO - === API CALL END ===
+2025-12-30 17:23:31,031 - INFO - === MEAL SUGGESTION API CALL START ===
+2025-12-30 17:23:32,302 - INFO - Timestamp: 2025-12-30 17:23:32
+2025-12-30 17:23:33,686 - INFO - === MEAL SUGGESTION API CALL START ===
+2025-12-30 17:23:33,688 - INFO - Timestamp: 2025-12-30 17:23:33
+2025-12-30 17:23:38,120 - INFO - === MEAL SUGGESTION API CALL START ===
+2025-12-30 17:23:38,169 - INFO - Timestamp: 2025-12-30 17:23:38
+2025-12-30 17:23:38,906 - INFO - === MEAL SUGGESTION API CALL START ===
+2025-12-30 17:23:38,906 - INFO - Timestamp: 2025-12-30 17:23:38
+2025-12-30 17:23:55,834 - INFO - === MEAL SUGGESTION API CALL START ===
+2025-12-30 17:23:55,848 - INFO - Timestamp: 2025-12-30 17:23:55
+2025-12-30 17:24:18,587 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-12-30 17:24:23,464 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-12-30 17:24:23,687 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-12-30 17:24:40,921 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-12-30 17:24:55,734 - INFO - === MEAL SUGGESTION API CALL END ===
+2025-12-30 17:26:17,065 - INFO - === MEAL SUGGESTION API CALL START (TEXT) ===
+2025-12-30 17:26:17,066 - INFO - Timestamp: 2025-12-30 17:26:17
+2025-12-30 17:27:14,681 - INFO - === MEAL SUGGESTION API CALL END ===
+2026-01-15 12:09:30,980 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2026-01-15 12:20:56,857 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2026-01-22 17:23:29,097 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+2026-01-22 17:24:00,131 - WARNING - Google Cloud services not configured: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
